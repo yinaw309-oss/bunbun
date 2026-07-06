@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream: #f8f1e7;
+  --oat: #ead9c4;
+  --cocoa: #6f5542;
+  --ink: #2f2924;
+  --blush: #f2c7c2;
+  --sage: #b9c9ae;
+  --butter: #f4da91;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+::selection {
+  background: var(--blush);
+  color: var(--ink);
+}
+
+.soft-focus {
+  background:
+    radial-gradient(circle at 15% 10%, rgba(242, 199, 194, 0.35), transparent 24rem),
+    radial-gradient(circle at 86% 14%, rgba(185, 201, 174, 0.35), transparent 24rem),
+    linear-gradient(180deg, #fffaf4 0%, #f8f1e7 100%);
+}
+
+.skeleton {
+  background: linear-gradient(90deg, rgba(255,255,255,0.45), rgba(234,217,196,0.55), rgba(255,255,255,0.45));
+  background-size: 200% 100%;
+  animation: shimmer 1.35s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: 100% 0; }
+  100% { background-position: -100% 0; }
+}

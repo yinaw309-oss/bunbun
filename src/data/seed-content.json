@@ -1,0 +1,200 @@
+{
+  "brand": {
+    "name": "Bunbun",
+    "tagline": "Small comforts for softer days.",
+    "description": "A UK-based lifestyle brand specialising in premium slow-rising squishies and sensory products.",
+    "email": "hello@bunbun.studio",
+    "instagram": "@bunbun.studio",
+    "tiktok": "@bunbun.squish",
+    "heroTitle": "Premium sensory toys for calm, cosy everyday moments.",
+    "heroCopy": "Carefully selected for softness, quality and playful design, Bunbun squishies bring a little comfort to desks, shelves, gifts and slow weekends.",
+    "newsletterTitle": "Join the soft list",
+    "newsletterCopy": "New drops, studio notes and calm little product stories, sent gently."
+  },
+  "banners": [
+    {
+      "id": "banner-hero",
+      "title": "Slow-rising comfort, styled for everyday life.",
+      "eyebrow": "Bunbun Studio",
+      "body": "Premium squishies, collectible minis and sensory gifts curated with a calm lifestyle point of view.",
+      "image": "/images/hero-bunbun.png",
+      "ctaLabel": "Explore collections",
+      "ctaHref": "/collections",
+      "active": true
+    },
+    {
+      "id": "banner-gifting",
+      "title": "Giftable softness for small happy rituals.",
+      "eyebrow": "Gift edit",
+      "body": "A gentle edit of characters, treats and minis designed for desks, shelves and thoughtful parcels.",
+      "image": "/images/story-lifestyle.png",
+      "ctaLabel": "View best sellers",
+      "ctaHref": "/collections",
+      "active": false
+    }
+  ],
+  "categories": [
+    {
+      "id": "animals",
+      "name": "Animals",
+      "slug": "animals",
+      "description": "Soft little characters with rounded shapes and gentle expressions.",
+      "accent": "#f2c7c2",
+      "hidden": false
+    },
+    {
+      "id": "food",
+      "name": "Food",
+      "slug": "food",
+      "description": "Comforting treats reimagined as slow-rising sensory pieces.",
+      "accent": "#f4da91",
+      "hidden": false
+    },
+    {
+      "id": "mini",
+      "name": "Mini",
+      "slug": "mini",
+      "description": "Small collectable pieces for pockets, desks and shelf styling.",
+      "accent": "#b9c9ae",
+      "hidden": false
+    },
+    {
+      "id": "limited",
+      "name": "Limited Edition",
+      "slug": "limited-edition",
+      "description": "Seasonal textures and rare characters for collectors.",
+      "accent": "#d6c3ef",
+      "hidden": false
+    }
+  ],
+  "products": [
+    {
+      "id": "cloud-bunny",
+      "title": "Cloud Bunny Squishy",
+      "slug": "cloud-bunny-squishy",
+      "categoryId": "animals",
+      "shortDescription": "A calm bunny-shaped slow-rising squishy with a soft matte finish.",
+      "description": "Cloud Bunny is designed as a gentle desk companion: soft, rounded and satisfying to squeeze after a long screen-heavy day.",
+      "features": ["Slow-rising foam", "Gift-ready size", "Soft-touch finish", "Collectable character"],
+      "material": "Premium PU foam",
+      "size": "Approx. 10 cm tall",
+      "shipping": "Ships from the UK in protective recyclable packaging.",
+      "priceLabel": "From £14",
+      "image": "/images/product-cloud-bunny.png",
+      "gallery": ["/images/product-cloud-bunny.png", "/images/story-lifestyle.png"],
+      "bestSeller": true,
+      "featured": true,
+      "hidden": false
+    },
+    {
+      "id": "butter-croissant",
+      "title": "Butter Croissant Squishy",
+      "slug": "butter-croissant-squishy",
+      "categoryId": "food",
+      "shortDescription": "A warm pastry-inspired squishy made for cosy gifting.",
+      "description": "Butter Croissant brings bakery charm to a calm sensory object, with a soft shape and a playful expression.",
+      "features": ["Bakery-inspired design", "Slow-rising texture", "Lightweight", "Shelf-friendly"],
+      "material": "Premium PU foam",
+      "size": "Approx. 12 cm wide",
+      "shipping": "Ships from the UK in protective recyclable packaging.",
+      "priceLabel": "From £13",
+      "image": "/images/product-butter-croissant.png",
+      "gallery": ["/images/product-butter-croissant.png", "/images/hero-bunbun.png"],
+      "bestSeller": true,
+      "featured": true,
+      "hidden": false
+    },
+    {
+      "id": "mellow-panda",
+      "title": "Mellow Panda Mini",
+      "slug": "mellow-panda-mini",
+      "categoryId": "mini",
+      "shortDescription": "A pocket-sized mini with a soft rounded silhouette.",
+      "description": "A tiny collectable piece for customers who like calm desk styling and miniature comfort objects.",
+      "features": ["Mini collectable", "Soft foam", "Easy to gift", "Desk friendly"],
+      "material": "Premium PU foam",
+      "size": "Approx. 6 cm tall",
+      "shipping": "Ships from the UK in protective recyclable packaging.",
+      "priceLabel": "From £8",
+      "image": "/images/product-cloud-bunny.png",
+      "gallery": ["/images/product-cloud-bunny.png", "/images/story-lifestyle.png"],
+      "bestSeller": false,
+      "featured": true,
+      "hidden": false
+    },
+    {
+      "id": "strawberry-milk",
+      "title": "Strawberry Milk Carton",
+      "slug": "strawberry-milk-carton",
+      "categoryId": "food",
+      "shortDescription": "A pastel treat squishy with a gentle sensory squeeze.",
+      "description": "A soft pastel piece for customers who love playful food-inspired collectibles with a premium feel.",
+      "features": ["Pastel palette", "Slow-rising squeeze", "Collectable scale", "Giftable"],
+      "material": "Premium PU foam",
+      "size": "Approx. 9 cm tall",
+      "shipping": "Ships from the UK in protective recyclable packaging.",
+      "priceLabel": "From £12",
+      "image": "/images/product-butter-croissant.png",
+      "gallery": ["/images/product-butter-croissant.png", "/images/hero-bunbun.png"],
+      "bestSeller": false,
+      "featured": false,
+      "hidden": false
+    },
+    {
+      "id": "limited-moon-bun",
+      "title": "Limited Moon Bun",
+      "slug": "limited-moon-bun",
+      "categoryId": "limited",
+      "shortDescription": "A seasonal soft toy with a quiet bedtime palette.",
+      "description": "A limited edit designed around calm evening routines, soft shelves and collectable seasonal gifting.",
+      "features": ["Limited run", "Soft neutral palette", "Premium foam", "Collector card ready"],
+      "material": "Premium PU foam",
+      "size": "Approx. 11 cm tall",
+      "shipping": "Ships from the UK in protective recyclable packaging.",
+      "priceLabel": "From £16",
+      "image": "/images/product-cloud-bunny.png",
+      "gallery": ["/images/product-cloud-bunny.png", "/images/story-lifestyle.png"],
+      "bestSeller": true,
+      "featured": false,
+      "hidden": false
+    },
+    {
+      "id": "sage-froglet",
+      "title": "Sage Froglet Squishy",
+      "slug": "sage-froglet-squishy",
+      "categoryId": "animals",
+      "shortDescription": "A soft sage character for playful calm and collectable display.",
+      "description": "Sage Froglet gives the animals collection a quieter colour note while keeping Bunbun's rounded, joyful design language.",
+      "features": ["Soft sage accent", "Slow-rising foam", "Rounded profile", "Collectable character"],
+      "material": "Premium PU foam",
+      "size": "Approx. 9 cm tall",
+      "shipping": "Ships from the UK in protective recyclable packaging.",
+      "priceLabel": "From £14",
+      "image": "/images/product-cloud-bunny.png",
+      "gallery": ["/images/product-cloud-bunny.png", "/images/hero-bunbun.png"],
+      "bestSeller": false,
+      "featured": false,
+      "hidden": false
+    }
+  ],
+  "reviews": [
+    {
+      "id": "review-1",
+      "name": "Maya",
+      "quote": "The product styling feels so calm and giftable. It looks like something I would keep on my desk, not hide in a drawer.",
+      "location": "London"
+    },
+    {
+      "id": "review-2",
+      "name": "Sophie",
+      "quote": "Soft, sweet and beautifully packed. The whole brand feels gentle without being childish.",
+      "location": "Manchester"
+    },
+    {
+      "id": "review-3",
+      "name": "Amelia",
+      "quote": "A lovely little sensory reset between work calls. The slow rise is exactly what I wanted.",
+      "location": "Bristol"
+    }
+  ]
+}
